@@ -1,0 +1,19 @@
+# captcha-gated-game-signup-captcha-gate-gaming-go-a
+
+> A single-binary Go game signup service with server-side captcha verification and moderation metadata.
+
+## What this repository proves
+
+User outcome: Shows a game signup decision with player assets, live events, and moderation queue data.
+Use case: captcha-gated-game-signup
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: go
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `infrai.captcha.verify`
+
+Infrai capabilities used: captcha.verify, auth.user.create
+Runnable entry points: `cmd/captcha-gate/main.go`
+Verification sources: `cmd/captcha-gate/main_test.go`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
